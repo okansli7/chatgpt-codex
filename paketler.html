@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto:wght@900&display=swap" rel="stylesheet">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yanimdavale | Paketler</title>
+  <meta name="description" content="Yanimdavale paketleri: Standart, Konfor ve Kurumsal çözümler." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body class="theme-light">
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__left">
+        <span class="dot"></span>
+        <span>7/24 Hizmetinizdeyiz</span>
+      </div>
+      <div class="topbar__right">
+        <a class="topbar__link" href="tel:+905467875184">📞 +90 546 787 51 84</a>
+        <button id="themeToggle" class="theme-toggle-btn" type="button" aria-label="Tema değiştir">
+          <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="logo" href="index.html" aria-label="Yanimdavale Ana Sayfa">
+        <img src="assets/logo.png" alt="Yanimdavale Logo" class="logo-img" />
+      </a>
+
+      <nav class="menu" id="menu" aria-label="Ana Menü">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hizmetler.html">Hizmetler</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="paketler.html">Paketler</a>
+        <a href="sss.html">Nasıl Çalışır</a>
+        <a href="sss.html">SSS</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-link" href="tel:+905467875184">📞 +90 546 787 51 84</a>
+        <a class="nav-link nav-link--wa" href="#" id="waNav">WhatsApp</a>
+      </div>
+
+      <button class="burger" id="burger" aria-label="Menü">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="packages" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Paketler</h2>
+          <p class="muted">Fiyatlar bölge/mesafe/süreye göre değişebilir. Net fiyat için WhatsApp’tan yaz.</p>
+        </div>
+
+        <div class="grid3">
+          <div class="box">
+            <h3>Standart</h3>
+            <p class="muted">Kısa mesafe / tek yön</p>
+            <ul class="list">
+              <li>✅ Hızlı yönlendirme</li>
+              <li>✅ Kapıdan kapıya hizmet</li>
+              <li>✅ WhatsApp destek</li>
+            </ul>
+            <a class="btn btn--wa" href="#" id="waPkg1" rel="noopener">Fiyat Sor</a>
+          </div>
+
+          <div class="box">
+            <h3>Konfor</h3>
+            <p class="muted">Gidiş–dönüş / etkinlik</p>
+            <ul class="list">
+              <li>✅ Bekleme opsiyonu</li>
+              <li>✅ Planlı servis</li>
+              <li>✅ Öncelikli destek</li>
+            </ul>
+            <a class="btn btn--wa" href="#" id="waPkg2" rel="noopener">Fiyat Sor</a>
+          </div>
+
+          <div class="box">
+            <h3>Kurumsal</h3>
+            <p class="muted">VIP / anlaşmalı</p>
+            <ul class="list">
+              <li>✅ Kurumsal faturalama</li>
+              <li>✅ Planlı operasyon</li>
+              <li>✅ Özel iletişim hattı</li>
+            </ul>
+            <a class="btn btn--wa" href="#" id="waPkg3" rel="noopener">Teklif Al</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <p class="footer__copy">© <span id="year"></span> Yanimdavale • Tüm hakları saklıdır.</p>
+        <p class="footer__credit">Yazılım: PollenCode</p>
+        <nav class="footer__nav" aria-label="Alt menü">
+          <a href="index.html">Ana Sayfa</a>
+          <a href="hizmetler.html">Hizmetler</a>
+          <a href="hakkimizda.html">Hakkımızda</a>
+          <a href="paketler.html">Paketler</a>
+          <a href="sss.html">Nasıl Çalışır</a>
+          <a href="sss.html">SSS</a>
+          <a href="iletisim.html">İletişim</a>
+        </nav>
+      </div>
+      <div class="footer__map">
+        <iframe
+          title="İstanbul Haritası"
+          src="https://www.google.com/maps?q=Istanbul&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

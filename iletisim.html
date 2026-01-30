@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto:wght@900&display=swap" rel="stylesheet">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yanimdavale | İletişim</title>
+  <meta name="description" content="Yanimdavale iletişim ve WhatsApp rezervasyon formu." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body class="theme-light">
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__left">
+        <span class="dot"></span>
+        <span>7/24 Hizmetinizdeyiz</span>
+      </div>
+      <div class="topbar__right">
+        <a class="topbar__link" href="tel:+905467875184">📞 +90 546 787 51 84</a>
+        <button id="themeToggle" class="theme-toggle-btn" type="button" aria-label="Tema değiştir">
+          <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="logo" href="index.html" aria-label="Yanimdavale Ana Sayfa">
+        <img src="assets/logo.png" alt="Yanimdavale Logo" class="logo-img" />
+      </a>
+
+      <nav class="menu" id="menu" aria-label="Ana Menü">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hizmetler.html">Hizmetler</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="paketler.html">Paketler</a>
+        <a href="sss.html">Nasıl Çalışır</a>
+        <a href="sss.html">SSS</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-link" href="tel:+905467875184">📞 +90 546 787 51 84</a>
+        <a class="nav-link nav-link--wa" href="#" id="waNav">WhatsApp</a>
+      </div>
+
+      <button class="burger" id="burger" aria-label="Menü">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="contact" class="section section--alt">
+      <div class="container">
+        <div class="section-heading">
+          <h2>İletişim & Rezervasyon</h2>
+          <p class="muted">Formu gönderince mesajın WhatsApp’a hazır metin olarak gider.</p>
+        </div>
+
+        <div class="contact">
+          <form class="form" id="contactForm">
+            <label>Ad Soyad
+              <input name="name" required placeholder="Adınız Soyadınız" />
+            </label>
+
+            <label>Telefon
+              <input name="email" required placeholder="+905467875184" />
+            </label>
+
+            <label>Alış Konumu
+              <input name="pickup" required placeholder="Adres veya konum" />
+            </label>
+
+            <label>Bırakış Konumu
+              <input name="dropoff" required placeholder="Adres veya konum" />
+            </label>
+
+            <label>Tarih / Saat
+              <input name="datetime" required placeholder="Örn: 28.01.2026 - 21:30" />
+            </label>
+
+            <label>Not
+              <textarea name="message" rows="4" placeholder="Tek yön mü? Gidiş-dönüş mü? Bekleme var mı?"></textarea>
+            </label>
+
+            <button class="btn btn--wa" type="submit">WhatsApp’tan Rezervasyon Gönder</button>
+            <p class="tiny muted">En hızlı dönüş WhatsApp üzerinden olur.</p>
+          </form>
+
+          <div class="card">
+            <h3>Yanimdavale</h3>
+            <p class="muted">
+              “Bir mesajla şoför kapında.”<br/>
+              WhatsApp’tan yaz, hızlı dönüş al.
+            </p>
+
+            <a class="btn btn--wa" id="waQuick" href="#" rel="noopener">WhatsApp</a>
+
+            <div class="social social--icons" style="margin-top:14px;">
+              <a href="https://instagram.com/yanimdavale" target="_blank" rel="noopener" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm10 2H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm-5 3.5A4.5 4.5 0 1 1 7.5 13 4.51 4.51 0 0 1 12 8.5zm0 2A2.5 2.5 0 1 0 14.5 13 2.5 2.5 0 0 0 12 10.5zm5-4a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"/>
+                </svg>
+                <span>yanimdavale</span>
+              </a>
+              <a href="https://facebook.com/yanimdavale" target="_blank" rel="noopener" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M13 9h3V6h-3c-2 0-3.5 1.2-3.5 3.6V12H7v3h2.5v6H13v-6h3l1-3h-4V9.9c0-.6.2-.9 1-0.9z"/>
+                </svg>
+                <span>yanimdavale</span>
+              </a>
+              <a href="mailto:yanimdavale@gmail.com" aria-label="Gmail">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v.2l8 5.2 8-5.2V7H4zm16 10V10l-8 5-8-5v7h16z"/>
+                </svg>
+                <span>yanimdavale@gmail.com</span>
+              </a>
+            </div>
+
+            <p class="tiny muted" style="margin-top:12px;">
+              * Şehir/mesafe/süreye göre fiyat değişebilir.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <p class="footer__copy">© <span id="year"></span> Yanimdavale • Tüm hakları saklıdır.</p>
+        <p class="footer__credit">Yazılım: PollenCode</p>
+        <nav class="footer__nav" aria-label="Alt menü">
+          <a href="index.html">Ana Sayfa</a>
+          <a href="hizmetler.html">Hizmetler</a>
+          <a href="hakkimizda.html">Hakkımızda</a>
+          <a href="paketler.html">Paketler</a>
+          <a href="sss.html">Nasıl Çalışır</a>
+          <a href="sss.html">SSS</a>
+          <a href="iletisim.html">İletişim</a>
+        </nav>
+      </div>
+      <div class="footer__map">
+        <iframe
+          title="İstanbul Haritası"
+          src="https://www.google.com/maps?q=Istanbul&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

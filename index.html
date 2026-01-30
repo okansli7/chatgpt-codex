@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto:wght@900&display=swap" rel="stylesheet">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yanimdavale | Şoförlü Vale Hizmeti</title>
+  <meta name="description" content="Yanimdavale ile şoförlü vale hizmeti: güvenli dönüş, konforlu ulaşım. 7/24 WhatsApp rezervasyon." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body class="theme-light">
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__left">
+        <span class="dot"></span>
+        <span>7/24 Hizmetinizdeyiz</span>
+      </div>
+
+      <div class="topbar__right">
+        <a class="topbar__link" href="tel:+905467875184">📞 +90 546 787 51 84</a>
+        <button id="themeToggle" class="theme-toggle-btn" type="button" aria-label="Tema değiştir">
+          <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="logo" href="#home" aria-label="Yanimdavale Ana Sayfa">
+        <img src="assets/logo.png" alt="Yanimdavale Logo" class="logo-img" />
+      </a>
+
+      <nav class="menu" id="menu" aria-label="Ana Menü">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hizmetler.html">Hizmetler</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="paketler.html">Paketler</a>
+        <a href="sss.html">Nasıl Çalışır</a>
+        <a href="sss.html">SSS</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-link" href="tel:+905467875184">📞 +90 546 787 51 84</a>
+        <a class="nav-link nav-link--wa" href="#" id="waNav">WhatsApp</a>
+      </div>
+
+      <button class="burger" id="burger" aria-label="Menü">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- HERO FULL SLIDER -->
+    <section class="hero-full" id="heroFull">
+      <div class="hero-track" id="heroSlider">
+        <div class="hero-slide is-active" style="--slide-image:url('assets/slide1.png'); background-image:var(--slide-image);">
+          <div class="hero-overlay"></div>
+          <div class="container hero-content">
+            <div class="hero-panel">
+              <p class="hero-kicker">İstanbul Genelinde 7/24 Profesyonel Şoförlü Vale</p>
+              <h1 class="hero-title">Güvenli Şoför Hizmeti</h1>
+              <p class="hero-sub">
+                30 dakika içinde bulunduğunuz noktadayız. Aracınızı teslim alır, güvenle adresinize bırakırız.
+              </p>
+
+              <div class="hero-cta">
+                <a class="btn btn--wa" id="waTop" href="#" rel="noopener">WhatsApp’tan Rezervasyon</a>
+                <a class="btn btn--ghost" id="waPrice" href="#" rel="noopener">Hemen Fiyat Al</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-slide" style="--slide-image:url('assets/slide2.png'); background-image:var(--slide-image);">
+          <div class="hero-overlay"></div>
+          <div class="container hero-content">
+            <div class="hero-panel">
+              <p class="hero-kicker">Kurumsal • VIP • Planlı Operasyon</p>
+              <h2 class="hero-title">Kurumsal & VIP Çözümler</h2>
+              <p class="hero-sub">
+                Toplantı, organizasyon, özel misafir… Planlı ve profesyonel ekip.
+              </p>
+
+              <div class="hero-cta">
+                <a class="btn btn--wa" id="waPkg3" href="#" rel="noopener">Kurumsal Teklif Al</a>
+                <a class="btn btn--ghost" href="#how">Nasıl Çalışır?</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-slide" style="--slide-image:url('assets/slide3.png'); background-image:var(--slide-image);">
+          <div class="hero-overlay"></div>
+          <div class="container hero-content">
+            <div class="hero-panel">
+              <p class="hero-kicker">Tek Yön • Saatlik Şoför</p>
+              <h2 class="hero-title">Yoğun Günlerde Ekstra Konfor</h2>
+              <p class="hero-sub">
+                Şehir içi transfer, saatlik şoför, tek yön hizmet. Zaman kazan, rahat et.
+              </p>
+
+              <div class="hero-cta">
+                <a class="btn btn--wa" id="waPkg1" href="#" rel="noopener">Tek Yön Fiyat Sor</a>
+                <a class="btn btn--ghost" href="#contact">Rezervasyon</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-dots" aria-label="Slider noktaları"></div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Hizmetler</h2>
+          <p class="muted">İhtiyacınıza özel güvenli ve profesyonel vale çözümleri.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="assets/slide1.png" alt="Şoförlü vale hizmeti" loading="lazy" />
+              <span class="service-card__tag">Gidiş–Dönüş</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Şoförlü Vale</h3>
+              <p>Restoran, düğün, etkinlik sonrası güvenli dönüş. Aracınızı güvenle teslim alır ve adresinize ulaştırırız.</p>
+              <ul>
+                <li>✅ Hızlı yönlendirme</li>
+                <li>✅ Güvenli teslim</li>
+                <li>✅ 7/24 destek</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="assets/slide3.png" alt="Tek yön ve saatlik şoför" loading="lazy" />
+              <span class="service-card__tag">Tek Yön</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Tek Yön / Saatlik Şoför</h3>
+              <p>Kısa süreli ihtiyaçlar ve şehir içi transferler için hızlı, konforlu ve güvenilir şoför desteği.</p>
+              <ul>
+                <li>✅ Esnek saat seçimi</li>
+                <li>✅ Konum bazlı yönlendirme</li>
+                <li>✅ Güvenli sürüş</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="assets/slide2.png" alt="Kurumsal vale çözümleri" loading="lazy" />
+              <span class="service-card__tag">Kurumsal</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Kurumsal & VIP</h3>
+              <p>Şirket anlaşmaları, özel misafir karşılama ve planlı organizasyonlar için profesyonel ekip desteği.</p>
+              <ul>
+                <li>✅ Kurumsal faturalama</li>
+                <li>✅ Planlı operasyon</li>
+                <li>✅ Özel iletişim hattı</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section section--alt">
+      <div class="container">
+        <div class="about">
+          <div class="about__content">
+            <span class="about__eyebrow">Hakkımızda</span>
+            <h2>Yanimdavale ile Güvenli ve Hızlı Vale Deneyimi</h2>
+            <p class="about__lead">
+              Yanimdavale.com olarak, İstanbul'un her köşesine hızla ulaşabilen, güvenli ve profesyonel vale hizmeti sunuyoruz.
+              Amacımız, araçlarınızı en güvenli şekilde teslim almak ve istediğiniz yere sorunsuz bir şekilde ulaştırmaktır.
+              Güler yüzlü, deneyimli ve sigortalı vale ekibimiz, her zaman yanınızda.
+            </p>
+            <p class="about__lead">
+              Yolculuğunuzun her anını daha rahat ve güvenli hale getirmek için, teknolojiyi kullanarak sizi en yakın
+              profesyonel valeye yönlendiriyoruz. 7/24 hizmet sunarak, aracınızı güvenle alıyor, hızla teslim ediyoruz.
+            </p>
+            <p class="about__lead">
+              Yolculuğunuzun her aşamasında yanınızda olmayı hedefliyoruz; çünkü biz, işimizi sadece bir hizmet olarak değil,
+              bir güvence olarak sunuyoruz.
+            </p>
+
+            <div class="about__highlights">
+              <div class="about__item">
+                <span class="about__icon" aria-hidden="true">⭐</span>
+                <div>
+                  <h3>Güvenli Teslim</h3>
+                  <p>Sigortalı ve eğitimli vale ekibimizle aracınız güvende.</p>
+                </div>
+              </div>
+              <div class="about__item">
+                <span class="about__icon" aria-hidden="true">⚡</span>
+                <div>
+                  <h3>Hızlı Yönlendirme</h3>
+                  <p>Konumunuza en yakın profesyonel valeye saniyeler içinde yönlendirme.</p>
+                </div>
+              </div>
+              <div class="about__item">
+                <span class="about__icon" aria-hidden="true">🛡️</span>
+                <div>
+                  <h3>7/24 Destek</h3>
+                  <p>Günün her saati ulaşılabilir ekip ve net bilgilendirme.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__visual">
+            <div class="about__image about__image--primary">
+              <img src="assets/slide2.png" alt="Profesyonel vale hizmeti" loading="lazy" />
+            </div>
+            <div class="about__image about__image--secondary">
+              <img src="assets/slide3.png" alt="Şehir içi güvenli ulaşım" loading="lazy" />
+            </div>
+            <div class="about__badge">
+              <span class="about__badge-title">30</span>
+              <span class="about__badge-sub">Dakikada Vale</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section id="packages" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Paketler</h2>
+          <p class="muted">Fiyatlar bölge/mesafe/süreye göre değişebilir. Net fiyat için WhatsApp’tan yaz.</p>
+        </div>
+
+        <div class="grid3">
+          <div class="box">
+            <h3>Standart</h3>
+            <p class="muted">Kısa mesafe / tek yön</p>
+            <ul class="list">
+              <li>✅ Hızlı yönlendirme</li>
+              <li>✅ Kapıdan kapıya hizmet</li>
+              <li>✅ WhatsApp destek</li>
+            </ul>
+            <a class="btn btn--wa" href="#" id="waPkg1" rel="noopener">Fiyat Sor</a>
+          </div>
+
+          <div class="box">
+            <h3>Konfor</h3>
+            <p class="muted">Gidiş–dönüş / etkinlik</p>
+            <ul class="list">
+              <li>✅ Bekleme opsiyonu</li>
+              <li>✅ Planlı servis</li>
+              <li>✅ Öncelikli destek</li>
+            </ul>
+            <a class="btn btn--wa" href="#" id="waPkg2" rel="noopener">Fiyat Sor</a>
+          </div>
+
+          <div class="box">
+            <h3>Kurumsal</h3>
+            <p class="muted">VIP / anlaşmalı</p>
+            <ul class="list">
+              <li>✅ Kurumsal faturalama</li>
+              <li>✅ Planlı operasyon</li>
+              <li>✅ Özel iletişim hattı</li>
+            </ul>
+            <a class="btn btn--wa" href="#" id="waPkg3" rel="noopener">Teklif Al</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW + FAQ -->
+    <section id="faq" class="section section--alt">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Nasıl Çalışır & Sıkça Sorulan Sorular (SSS)</h2>
+          <p class="muted">Tüm süreç ve merak edilenler tek yerde.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>1) Bilgileri nasıl göndermeliyim?</summary>
+            <p>WhatsApp’tan konum, tarih/saat ve güzergâh bilgisini yazmanız yeterlidir.</p>
+          </details>
+          <details class="faq-item">
+            <summary>2) Şoför yönlendirme süreci nasıl ilerler?</summary>
+            <p>En uygun şoförü belirleyip yönlendiriyoruz. Gerekirse kısa bir teyit araması yapabiliriz.</p>
+          </details>
+          <details class="faq-item">
+            <summary>3) Güvenli varış nasıl sağlanır?</summary>
+            <p>Aracınız teslim alınır, güvenli şekilde adresinize ulaştırılır ve süreç tamamlanır.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Vale hizmetini nasıl çağırabilirim?</summary>
+            <p>Vale hizmetimizi çağırmak için web sitemiz üzerinden ya da telefonla bizimle iletişime geçebilirsiniz. Hızlıca bulunduğunuz konuma en yakın valeyi yönlendireceğiz.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Vale hizmeti İstanbul’un hangi bölgelerinde mevcut?</summary>
+            <p>İstanbul genelinde 7/24 vale hizmeti sunuyoruz. Şehirdeki her lokasyona en hızlı şekilde ulaşmak için geniş bir ekip ve ulaşım ağına sahibiz.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Vale ekibinizin güvenliği nasıl sağlanıyor?</summary>
+            <p>Tüm vale ekiplerimiz eğitimli, deneyimli ve sigortalıdır. Aracınızı teslim alırken güvenliğinizi en üst düzeyde tutarak profesyonel hizmet sunuyoruz.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Hizmetin ücretini nasıl öğrenebilirim?</summary>
+            <p>Ücretlerimiz, hizmetin alındığı konum ve aracınızın tipine göre değişiklik gösterebilir. Fiyat bilgisini, hizmet talebiniz sonrası net olarak ileteceğiz.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Vale aracıma zarar verir mi?</summary>
+            <p>Vale hizmetimizde araç güvenliği bizim için en önemli önceliktir. Tüm araçlar sigortalıdır ve hizmetimizi sağlarken aracınıza zarar vermemek için gereken özeni gösteririz.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Ne zaman vale çağırmalıyım?</summary>
+            <p>Vale hizmetimizi anında çağırabileceğiniz gibi, gelecekteki bir tarih için de rezervasyon yapabilirsiniz. Ancak, aracınızın alımı için zamanında başvurmanız, hızlı teslimat ve alım süreci için önemlidir.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Vale hizmeti ne kadar sürer?</summary>
+            <p>Vale hizmeti, çağrı yapılan konum ve trafik durumuna bağlı olarak değişiklik gösterebilir. Ancak genellikle hizmetin alımı ve teslimatı kısa bir süre içinde tamamlanmaktadır.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Hizmet sırasında araçlarıma özel dikkat gösteriliyor mu?</summary>
+            <p>Evet! Araçlarınıza özel dikkat gösteriliyor. Vale ekibimiz, aracınızı dikkatle kullanır ve güvenli bir şekilde teslim eder. Tüm araçlar, hizmet sırasında dikkatlice korunur.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Hizmette herhangi bir ek ücret var mı?</summary>
+            <p>Hizmet esnasında, gece tarifesi veya mesafe gibi ek ücretler olabilir. Fakat bu tür ücretler hizmet talebi sırasında net bir şekilde bilgilendirileceksiniz.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Beni arayan vale hizmetini nasıl değerlendirebilirim?</summary>
+            <p>Her zaman müşterilerimizin geri bildirimlerine açığız. Bize e-posta veya telefonla ulaşarak, aldığınız hizmetle ilgili yorum yapabilirsiniz.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section--alt">
+      <div class="container">
+        <div class="section-heading">
+          <h2>İletişim & Rezervasyon</h2>
+          <p class="muted">Formu gönderince mesajın WhatsApp’a hazır metin olarak gider.</p>
+        </div>
+
+        <div class="contact">
+          <form class="form" id="contactForm">
+            <label>Ad Soyad
+              <input name="name" required placeholder="Adınız Soyadınız" />
+            </label>
+
+            <label>Telefon
+              <input name="email" required placeholder="+905467875184" />
+            </label>
+
+            <label>Alış Konumu
+              <input name="pickup" required placeholder="Adres veya konum" />
+            </label>
+
+            <label>Bırakış Konumu
+              <input name="dropoff" required placeholder="Adres veya konum" />
+            </label>
+
+            <label>Tarih / Saat
+              <input name="datetime" required placeholder="Örn: 28.01.2026 - 21:30" />
+            </label>
+
+            <label>Not
+              <textarea name="message" rows="4" placeholder="Tek yön mü? Gidiş-dönüş mü? Bekleme var mı?"></textarea>
+            </label>
+
+            <button class="btn btn--wa" type="submit">WhatsApp’tan Rezervasyon Gönder</button>
+            <p class="tiny muted">En hızlı dönüş WhatsApp üzerinden olur.</p>
+          </form>
+
+          <div class="card">
+            <h3>Yanimdavale</h3>
+            <p class="muted">
+              “Bir mesajla şoför kapında.”<br/>
+              WhatsApp’tan yaz, hızlı dönüş al.
+            </p>
+
+            <a class="btn btn--wa" id="waQuick" href="#" rel="noopener">WhatsApp</a>
+
+            <div class="social social--icons" style="margin-top:14px;">
+              <a href="https://instagram.com/yanimdavale" target="_blank" rel="noopener" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm10 2H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm-5 3.5A4.5 4.5 0 1 1 7.5 13 4.51 4.51 0 0 1 12 8.5zm0 2A2.5 2.5 0 1 0 14.5 13 2.5 2.5 0 0 0 12 10.5zm5-4a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"/>
+                </svg>
+                <span>yanimdavale</span>
+              </a>
+              <a href="https://facebook.com/yanimdavale" target="_blank" rel="noopener" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M13 9h3V6h-3c-2 0-3.5 1.2-3.5 3.6V12H7v3h2.5v6H13v-6h3l1-3h-4V9.9c0-.6.2-.9 1-0.9z"/>
+                </svg>
+                <span>yanimdavale</span>
+              </a>
+              <a href="mailto:yanimdavale@gmail.com" aria-label="Gmail">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v.2l8 5.2 8-5.2V7H4zm16 10V10l-8 5-8-5v7h16z"/>
+                </svg>
+                <span>yanimdavale@gmail.com</span>
+              </a>
+            </div>
+
+            <p class="tiny muted" style="margin-top:12px;">
+              * Şehir/mesafe/süreye göre fiyat değişebilir.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="wa-float" id="waFloat" href="#" aria-label="WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="#25D366" aria-hidden="true">
+      <path d="M19.11 17.44c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.14-.42-2.17-1.34-.8-.71-1.34-1.59-1.5-1.86-.16-.27-.02-.42.12-.56.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.45-.46-.61-.47-.16-.01-.34-.01-.52-.01-.18 0-.48.07-.73.34-.25.27-.96.93-.96 2.27s.99 2.63 1.13 2.82c.14.18 1.95 2.98 4.73 4.18.66.28 1.17.45 1.57.58.66.21 1.26.18 1.73.11.53-.08 1.6-.65 1.83-1.28.23-.63.23-1.17.16-1.28-.07-.11-.25-.18-.52-.32zM16.02 3C9.39 3 4 8.39 4 15.02c0 2.65.87 5.09 2.34 7.06L4 29l7.1-2.29c1.9 1.03 4.08 1.62 6.38 1.62 6.63 0 12.02-5.39 12.02-12.02C28.04 8.39 22.65 3 16.02 3z"/>
+    </svg>
+  </a>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <p class="footer__copy">© <span id="year"></span> Yanimdavale • Tüm hakları saklıdır.</p>
+        <p class="footer__credit">Yazılım: PollenCode</p>
+        <nav class="footer__nav" aria-label="Alt menü">
+          <a href="index.html">Ana Sayfa</a>
+          <a href="hizmetler.html">Hizmetler</a>
+          <a href="hakkimizda.html">Hakkımızda</a>
+          <a href="paketler.html">Paketler</a>
+          <a href="sss.html">Nasıl Çalışır</a>
+          <a href="sss.html">SSS</a>
+          <a href="iletisim.html">İletişim</a>
+        </nav>
+      </div>
+      <div class="footer__map">
+        <iframe
+          title="İstanbul Haritası"
+          src="https://www.google.com/maps?q=Istanbul&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
